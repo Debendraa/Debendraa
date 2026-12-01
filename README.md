@@ -33,19 +33,12 @@ Windows & Linux server administration · Remote desktop (RDP) · Web development
 
 ## 📌 Featured Projects
 
-Pin your best repositories from your profile page to showcase your sysadmin and developer work here.
 
-Current projects include RDP/remote desktop tooling, FreeRDP, Kali Codespace, and Ubuntu live environments.
 
 ---
 
 ## 📊 GitHub Stats
 
-![Debendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=Debendraa&show_icons=true&theme=dark&hide_border=false)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Debendraa&layout=compact&theme=dark&hide_border=false)
-
----
 
 ## 🤝 Connect
 
